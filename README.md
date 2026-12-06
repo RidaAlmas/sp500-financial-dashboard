@@ -2,7 +2,7 @@
 
 An executive financial scorecard covering 496 S&P 500 companies — revenue, net income, margins, and quarterly growth — built with a SQL-first workflow.
 
-**Live dashboard:** https://claude.ai/artifact/TzqmkQqjhL6KmPvccjwyUY
+**Live dashboard:** https://ridaalmas.github.io/sp500-financial-dashboard/dashboard/dashboard.html
 
 ## Project overview
 
